@@ -38,8 +38,9 @@ html.ym-theme-on::before {
   opacity: calc(0.25 + var(--ym-intensity) * 0.75);
 }
 
-/* 홈 위쪽에 깔리는 유튜브 자체 배경 이미지: 높이 446px 에서 뚝 끊겨 단층처럼 보여서 숨긴다 */
-html.ym-theme-on ytmusic-fullbleed-thumbnail-renderer {
+/* 홈 위쪽에 깔리는 유튜브 자체 배경 이미지: 높이 446px 에서 뚝 끊겨 단층처럼 보여서 숨긴다.
+   아티스트 페이지 헤더(visual/immersive header)의 프로필 사진도 같은 요소라 그건 남긴다 */
+html.ym-theme-on ytmusic-fullbleed-thumbnail-renderer:not(ytmusic-visual-header-renderer *, ytmusic-immersive-header-renderer *) {
   display: none !important;
 }
 
